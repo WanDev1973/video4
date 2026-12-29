@@ -1,0 +1,39 @@
+video {
+  width: 100%;
+  height: auto;
+  auto-play: true;
+  audio: true;
+}
+
+.container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.video-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+video {
+  max-width: 90%;
+  height: auto;
+}
+.h1 {
+  color: rgb(255, 92, 203);
+  margin-bottom: 0;
+  gap: 0;
+}
+.h2 {
+  color: rgb(255, 92, 203);
+  margin-top: 0;
+  margin-bottom: 0;
+  gap: 0;
+}
+.h3 {
+  color: rgb(255, 92, 203);
+  margin-top: 0;
+  gap: 0;
+}
